@@ -1,0 +1,3 @@
+-keep class com.vidyarthi.bus.model.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

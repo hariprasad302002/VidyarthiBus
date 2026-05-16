@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vidyarthi-Bus</string>
+    <string name="tagline">Know before you go 🚌</string>
+    <string name="admin_panel">Admin Panel</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="select_route">Select a route…</string>
+    <string name="crowd_empty">Empty</string>
+    <string name="crowd_moderate">Moderate</string>
+    <string name="crowd_full">Full</string>
+    <string name="report_success">Report submitted! Thank you.</string>
+    <string name="no_internet">No internet connection.</string>
+</resources>

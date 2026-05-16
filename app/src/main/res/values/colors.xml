@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#003c8f</color>
+    <color name="primary_light">#5e92f3</color>
+    <color name="accent">#FF6F00</color>
+
+    <!-- Crowd indicators -->
+    <color name="crowd_empty">#2E7D32</color>
+    <color name="crowd_moderate">#F57F17</color>
+    <color name="crowd_full">#C62828</color>
+
+    <!-- UI -->
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="divider">#E5E7EB</color>
+</resources>
