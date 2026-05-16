@@ -1,0 +1,35 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Project exclude paths
+/app/build/
+/app/build/intermediates/javac/debug/classes/
+
+# Sensitive files
+/app/google-services.json
+/google-services.json
+keystore.properties
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+*.env
+*.local
+
+# Crash logs and temporary files
+hs_err_pid*.log
+replay_pid*.log
